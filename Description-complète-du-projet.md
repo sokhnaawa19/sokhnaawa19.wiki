@@ -23,7 +23,7 @@ Avec la croissance exponentielle de l’internet sur le continent africain en pa
 Le commerce numérique propose des services adaptés aux réalités de la population africaine et à leurs besoins locaux tout en gardant les standards de qualité.
  Cette idée permet de contribuer au bien-être de la communauté sénégalaise, de faciliter sa condition de vie en permettant de réduire les charges de travail des parents, de faciliter les débuts des cours des élèves, de permettre les échanges entre les parents etc…… 
 ## Objectifs :
- ![](http://assets.irinnews.org/s3fs-public/images/209173.jpg)
+
 
 
 - Créer un site web responsive utilisable 24h sur 24 et adapté aux technologies utilisées par les populations.
