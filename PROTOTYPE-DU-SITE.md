@@ -18,7 +18,7 @@ lorsqu'on clique sur le lien des produits en vente
 ![8](https://user-images.githubusercontent.com/35166109/36031117-9af15fee-0da1-11e8-8e29-e82d78def186.PNG)
 # voir ma liste
 ![9](https://user-images.githubusercontent.com/35166109/36031119-9b523968-0da1-11e8-8c27-0de13cc87b1c.PNG)
-## Déposez votre liste scolaire (lorsqu'on click sur "envoyer ma liste"
+## Déposez votre liste scolaire (lorsqu'on click sur "envoyer ma liste")
 ![10](https://user-images.githubusercontent.com/35166109/36031121-9c140cb4-0da1-11e8-8776-71ccb7d9c7ab.PNG)
 # TROC LIVRES (accueil)
 ![11](https://user-images.githubusercontent.com/35166109/36031122-9cd2a214-0da1-11e8-8a1a-9ccd58100dfd.PNG)
