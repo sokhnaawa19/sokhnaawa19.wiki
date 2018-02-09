@@ -1,8 +1,10 @@
 # Accueil
+
 ![1](https://user-images.githubusercontent.com/35166109/36031109-98b11184-0da1-11e8-8d17-4ef81f8dce33.PNG)
-## bande déroulante lorsqu'on click sur le lien des produits en vente
+## bande déroulante 
+lorsqu'on clique sur le lien des produits en vente
 ![2](https://user-images.githubusercontent.com/35166109/36031111-98f50c0e-0da1-11e8-97d9-fb6dbaeecb07.PNG)
-### page qui s'affiche lorsqu'on click sur un produits de la bande déroulante
+### page qui s'affiche lorsqu'on clique sur un produit de la bande déroulante
 ![3](https://user-images.githubusercontent.com/35166109/36031112-99954bb0-0da1-11e8-913d-c8abd7079157.PNG)
 # Me connecter à mon compte
 ![4](https://user-images.githubusercontent.com/35166109/36031113-99e2bbf2-0da1-11e8-82cf-e612275423c9.PNG)
@@ -10,7 +12,7 @@
  ![5](https://user-images.githubusercontent.com/35166109/36031114-9a1e702a-0da1-11e8-8378-281a44a32ffe.PNG)
 ### page qui s'affiche lorsqu'on click sur "je crée mon compte"
 ![6](https://user-images.githubusercontent.com/35166109/36031115-9a5a2ab6-0da1-11e8-9329-61c9187a1993.PNG)
-## mon compte (lorsqu'on click sur "connexion"
+## mon compte (lorsqu'on click sur "connexion")
 ![7](https://user-images.githubusercontent.com/35166109/36031116-9aac19ca-0da1-11e8-9817-145a03e63791.PNG)
 # voir mon panier
 ![8](https://user-images.githubusercontent.com/35166109/36031117-9af15fee-0da1-11e8-8e29-e82d78def186.PNG)
